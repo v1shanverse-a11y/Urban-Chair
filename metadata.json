@@ -1,0 +1,6 @@
+{
+  "name": "Urban Chair — Unisex Salon",
+  "description": "Classy, mobile-first unisex salon website for Urban Chair by Neha Sharma, featuring transparent starting prices, Google Sheet live updates, bridal enquiries, draggable before-and-after gallery, and WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
